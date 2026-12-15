@@ -2,7 +2,7 @@
 
 ## S3E2 · The Sign of Three
 
-**BBC《Sherlock》S3E2《The Sign of Three》(2014)**
+**BBC *Sherlock* S3E2 "The Sign of Three"(2014)**
 
 **Context:** John Watson marries Mary Morstan, and Sherlock is his best man. At the reception he stands up with a stack of cue cards and gives the speech. It opens like an insult to everyone in the room, then turns into the most sincere thing Sherlock says about John in the whole series. The speech then runs on into the stories of their cases, and Sherlock realises mid-speech that someone at the wedding is about to be murdered.
 

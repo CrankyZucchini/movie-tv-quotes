@@ -1,19 +1,18 @@
-# 🎬 Movie & TV Quotes · 影视经典台词
+# 🎬 Movie & TV Quotes
 
 A personal collection of lines from films and TV shows that stuck with me.
-收录喜欢的电影、电视剧里的经典台词。
 
-## Index · 目录
+## Index
 
-### TV · 剧集
+### TV
 - [Sherlock (BBC, 2010–2017)](tv/sherlock.md)
 
-### Movies · 电影
+### Movies
 - _(none yet)_
 
-## How it's organized · 结构
+## How it's organized
 
 - `tv/` has one file per show, `movies/` one file per film.
 - Inside a show's file, quotes are grouped by episode (`S3E2 · The Sign of Three`).
-- Each quote is a plain blockquote paragraph, with an optional one-line note on the scene.
+- Each entry has a source line, a short context paragraph, then the quote as one plain paragraph.
 - New show or film? Copy [`TEMPLATE.md`](TEMPLATE.md), then add a line to the index above.
