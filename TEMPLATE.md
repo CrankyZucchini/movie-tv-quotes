@@ -2,6 +2,8 @@
 
 ## S1E1 · Episode Title
 
-One-line note on the scene (optional).
+**Network《Title》S1E1《Episode Title》(Year)**
+
+**Context:** Who is speaking, to whom, and what is happening in the scene.
 
 > The quote, as one paragraph.
