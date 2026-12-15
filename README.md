@@ -6,6 +6,7 @@ A personal collection of lines from films and TV shows that stuck with me.
 
 ### TV
 - [Hannibal (NBC, 2013–2015)](tv/hannibal.md)
+- [Killing Eve (2018–2022)](tv/killing-eve.md)
 - [Sherlock (BBC, 2010–2017)](tv/sherlock.md)
 
 ### Movies
