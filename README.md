@@ -5,6 +5,7 @@ A personal collection of lines from films and TV shows that stuck with me.
 ## Index
 
 ### TV
+- [Hannibal (NBC, 2013–2015)](tv/hannibal.md)
 - [Sherlock (BBC, 2010–2017)](tv/sherlock.md)
 
 ### Movies
