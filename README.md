@@ -13,6 +13,7 @@ A personal collection of lines from films and TV shows that stuck with me.
 
 ### Movies
 - [Interstellar (2014)](movies/interstellar.md)
+- [Pulp Fiction (1994)](movies/pulp-fiction.md)
 
 ## How it's organized
 
