@@ -7,6 +7,7 @@ A personal collection of lines from films and TV shows that stuck with me.
 ### TV
 - [Hannibal (NBC, 2013–2015)](tv/hannibal.md)
 - [Killing Eve (2018–2022)](tv/killing-eve.md)
+- [Peaky Blinders (BBC, 2013–2022)](tv/peaky-blinders.md)
 - [Person of Interest (CBS, 2011–2016)](tv/person-of-interest.md)
 - [The Vampire Diaries (The CW, 2009–2017)](tv/the-vampire-diaries.md)
 - [Sherlock (BBC, 2010–2017)](tv/sherlock.md)
